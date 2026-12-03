@@ -1,0 +1,488 @@
+[
+ {
+  "code": 1,
+  "name": "Adana",
+  "lat": 36.986,
+  "lon": 35.325
+ },
+ {
+  "code": 2,
+  "name": "Adıyaman",
+  "lat": 37.764,
+  "lon": 38.276
+ },
+ {
+  "code": 3,
+  "name": "Afyonkarahisar",
+  "lat": 38.757,
+  "lon": 30.543
+ },
+ {
+  "code": 4,
+  "name": "Ağrı",
+  "lat": 39.715,
+  "lon": 43.04
+ },
+ {
+  "code": 5,
+  "name": "Amasya",
+  "lat": 40.653,
+  "lon": 35.833
+ },
+ {
+  "code": 6,
+  "name": "Ankara",
+  "lat": 39.92,
+  "lon": 32.854
+ },
+ {
+  "code": 7,
+  "name": "Antalya",
+  "lat": 36.908,
+  "lon": 30.696
+ },
+ {
+  "code": 8,
+  "name": "Artvin",
+  "lat": 41.182,
+  "lon": 41.822
+ },
+ {
+  "code": 9,
+  "name": "Aydın",
+  "lat": 37.845,
+  "lon": 27.84
+ },
+ {
+  "code": 10,
+  "name": "Balıkesir",
+  "lat": 39.649,
+  "lon": 27.886
+ },
+ {
+  "code": 11,
+  "name": "Bilecik",
+  "lat": 40.142,
+  "lon": 29.979
+ },
+ {
+  "code": 12,
+  "name": "Bingöl",
+  "lat": 38.885,
+  "lon": 40.494
+ },
+ {
+  "code": 13,
+  "name": "Bitlis",
+  "lat": 38.401,
+  "lon": 42.108
+ },
+ {
+  "code": 14,
+  "name": "Bolu",
+  "lat": 40.736,
+  "lon": 31.606
+ },
+ {
+  "code": 15,
+  "name": "Burdur",
+  "lat": 37.72,
+  "lon": 30.291
+ },
+ {
+  "code": 16,
+  "name": "Bursa",
+  "lat": 40.196,
+  "lon": 29.06
+ },
+ {
+  "code": 17,
+  "name": "Çanakkale",
+  "lat": 40.156,
+  "lon": 26.413
+ },
+ {
+  "code": 18,
+  "name": "Çankırı",
+  "lat": 40.6,
+  "lon": 33.615
+ },
+ {
+  "code": 19,
+  "name": "Çorum",
+  "lat": 40.549,
+  "lon": 34.953
+ },
+ {
+  "code": 20,
+  "name": "Denizli",
+  "lat": 37.774,
+  "lon": 29.087
+ },
+ {
+  "code": 21,
+  "name": "Diyarbakır",
+  "lat": 37.914,
+  "lon": 40.217
+ },
+ {
+  "code": 22,
+  "name": "Edirne",
+  "lat": 41.677,
+  "lon": 26.556
+ },
+ {
+  "code": 23,
+  "name": "Elazığ",
+  "lat": 38.674,
+  "lon": 39.223
+ },
+ {
+  "code": 24,
+  "name": "Erzincan",
+  "lat": 39.739,
+  "lon": 39.49
+ },
+ {
+  "code": 25,
+  "name": "Erzurum",
+  "lat": 39.909,
+  "lon": 41.277
+ },
+ {
+  "code": 26,
+  "name": "Eskişehir",
+  "lat": 39.777,
+  "lon": 30.521
+ },
+ {
+  "code": 27,
+  "name": "Gaziantep",
+  "lat": 37.059,
+  "lon": 37.383
+ },
+ {
+  "code": 28,
+  "name": "Giresun",
+  "lat": 40.917,
+  "lon": 38.387
+ },
+ {
+  "code": 29,
+  "name": "Gümüşhane",
+  "lat": 40.46,
+  "lon": 39.472
+ },
+ {
+  "code": 30,
+  "name": "Hakkari",
+  "lat": 37.574,
+  "lon": 43.741
+ },
+ {
+  "code": 31,
+  "name": "Hatay",
+  "lat": 36.207,
+  "lon": 36.157
+ },
+ {
+  "code": 32,
+  "name": "Isparta",
+  "lat": 37.764,
+  "lon": 30.552
+ },
+ {
+  "code": 33,
+  "name": "Mersin",
+  "lat": 36.812,
+  "lon": 34.639
+ },
+ {
+  "code": 34,
+  "name": "İstanbul",
+  "lat": 41.014,
+  "lon": 28.95
+ },
+ {
+  "code": 35,
+  "name": "İzmir",
+  "lat": 38.413,
+  "lon": 27.138
+ },
+ {
+  "code": 36,
+  "name": "Kars",
+  "lat": 40.598,
+  "lon": 43.085
+ },
+ {
+  "code": 37,
+  "name": "Kastamonu",
+  "lat": 41.378,
+  "lon": 33.775
+ },
+ {
+  "code": 38,
+  "name": "Kayseri",
+  "lat": 38.732,
+  "lon": 35.485
+ },
+ {
+  "code": 39,
+  "name": "Kırklareli",
+  "lat": 41.735,
+  "lon": 27.225
+ },
+ {
+  "code": 40,
+  "name": "Kırşehir",
+  "lat": 39.146,
+  "lon": 34.164
+ },
+ {
+  "code": 41,
+  "name": "Kocaeli",
+  "lat": 40.765,
+  "lon": 29.94
+ },
+ {
+  "code": 42,
+  "name": "Konya",
+  "lat": 37.871,
+  "lon": 32.485
+ },
+ {
+  "code": 43,
+  "name": "Kütahya",
+  "lat": 39.424,
+  "lon": 29.983
+ },
+ {
+  "code": 44,
+  "name": "Malatya",
+  "lat": 38.35,
+  "lon": 38.317
+ },
+ {
+  "code": 45,
+  "name": "Manisa",
+  "lat": 38.612,
+  "lon": 27.426
+ },
+ {
+  "code": 46,
+  "name": "Kahramanmaraş",
+  "lat": 37.585,
+  "lon": 36.926
+ },
+ {
+  "code": 47,
+  "name": "Mardin",
+  "lat": 37.313,
+  "lon": 40.744
+ },
+ {
+  "code": 48,
+  "name": "Muğla",
+  "lat": 37.218,
+  "lon": 28.366
+ },
+ {
+  "code": 49,
+  "name": "Muş",
+  "lat": 38.732,
+  "lon": 41.485
+ },
+ {
+  "code": 50,
+  "name": "Nevşehir",
+  "lat": 38.625,
+  "lon": 34.712
+ },
+ {
+  "code": 51,
+  "name": "Niğde",
+  "lat": 37.966,
+  "lon": 34.679
+ },
+ {
+  "code": 52,
+  "name": "Ordu",
+  "lat": 40.978,
+  "lon": 37.89
+ },
+ {
+  "code": 53,
+  "name": "Rize",
+  "lat": 41.021,
+  "lon": 40.522
+ },
+ {
+  "code": 54,
+  "name": "Sakarya",
+  "lat": 40.781,
+  "lon": 30.403
+ },
+ {
+  "code": 55,
+  "name": "Samsun",
+  "lat": 41.28,
+  "lon": 36.336
+ },
+ {
+  "code": 56,
+  "name": "Siirt",
+  "lat": 37.929,
+  "lon": 41.941
+ },
+ {
+  "code": 57,
+  "name": "Sinop",
+  "lat": 42.027,
+  "lon": 35.163
+ },
+ {
+  "code": 58,
+  "name": "Sivas",
+  "lat": 39.748,
+  "lon": 37.016
+ },
+ {
+  "code": 59,
+  "name": "Tekirdağ",
+  "lat": 40.978,
+  "lon": 27.511
+ },
+ {
+  "code": 60,
+  "name": "Tokat",
+  "lat": 40.314,
+  "lon": 36.554
+ },
+ {
+  "code": 61,
+  "name": "Trabzon",
+  "lat": 41.005,
+  "lon": 39.727
+ },
+ {
+  "code": 62,
+  "name": "Tunceli",
+  "lat": 39.099,
+  "lon": 39.544
+ },
+ {
+  "code": 63,
+  "name": "Şanlıurfa",
+  "lat": 37.167,
+  "lon": 38.794
+ },
+ {
+  "code": 64,
+  "name": "Uşak",
+  "lat": 38.674,
+  "lon": 29.406
+ },
+ {
+  "code": 65,
+  "name": "Van",
+  "lat": 38.495,
+  "lon": 43.383
+ },
+ {
+  "code": 66,
+  "name": "Yozgat",
+  "lat": 39.82,
+  "lon": 34.804
+ },
+ {
+  "code": 67,
+  "name": "Zonguldak",
+  "lat": 41.451,
+  "lon": 31.793
+ },
+ {
+  "code": 68,
+  "name": "Aksaray",
+  "lat": 38.373,
+  "lon": 34.025
+ },
+ {
+  "code": 69,
+  "name": "Bayburt",
+  "lat": 40.256,
+  "lon": 40.223
+ },
+ {
+  "code": 70,
+  "name": "Karaman",
+  "lat": 37.181,
+  "lon": 33.215
+ },
+ {
+  "code": 71,
+  "name": "Kırıkkale",
+  "lat": 39.845,
+  "lon": 33.506
+ },
+ {
+  "code": 72,
+  "name": "Batman",
+  "lat": 37.887,
+  "lon": 41.132
+ },
+ {
+  "code": 73,
+  "name": "Şırnak",
+  "lat": 37.514,
+  "lon": 42.454
+ },
+ {
+  "code": 74,
+  "name": "Bartın",
+  "lat": 41.636,
+  "lon": 32.337
+ },
+ {
+  "code": 75,
+  "name": "Ardahan",
+  "lat": 41.109,
+  "lon": 42.702
+ },
+ {
+  "code": 76,
+  "name": "Iğdır",
+  "lat": 39.924,
+  "lon": 44.045
+ },
+ {
+  "code": 77,
+  "name": "Yalova",
+  "lat": 40.655,
+  "lon": 29.277
+ },
+ {
+  "code": 78,
+  "name": "Karabük",
+  "lat": 41.205,
+  "lon": 32.628
+ },
+ {
+  "code": 79,
+  "name": "Kilis",
+  "lat": 36.716,
+  "lon": 37.115
+ },
+ {
+  "code": 80,
+  "name": "Osmaniye",
+  "lat": 37.074,
+  "lon": 36.248
+ },
+ {
+  "code": 81,
+  "name": "Düzce",
+  "lat": 40.839,
+  "lon": 31.164
+ }
+]
