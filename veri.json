@@ -1,14 +1,14 @@
 {
-  "version": 4,
+  "version": 5,
   "updatedAt": "2026-12-03",
-  "source": "BOTAŞ İl Bazında Aylık Tüketim Limitleri (2026; Kasım–Aralık güncellemesi dahil) – referansenerji.com tablosundan aktarıldı. Sistem kullanım bedeli: İGDAŞ konut Kademe-1 2,685130 TL/Sm³ (EPDK, 1 Nisan 2026); diğer iller için tahmini olarak aynı değer kullanılır, ilk faturayla düzeltilir.",
+  "source": "BOTAŞ İl Bazında Aylık Tüketim Limitleri (2026; Kasım–Aralık güncellemesi dahil; 81 ilde BOTAŞ tablosuyla karşılaştırıldı). Fiyat: BOTAŞ 4 Nisan 2026 tarifesi (Kademe-1 10,625, Kademe-2 18 TL/Sm³), ÖTV 0,1468 TL/Sm³, KDV %20. Sistem kullanım bedeli (konut Kademe-1): İGDAŞ 2,68513 (EPDK, 1 Nisan 2026), BaşkentGaz 3,00 (Şubat 2026), İzmirgaz 3,77 (Şubat 2026), Enerya Antalya 5,21 (Şubat 2026), Palen 4,87 (Şubat 2026), Samgaz 2,14 (EPDK, 1 Nisan 2026), Selçuk Doğalgaz 3,62528 (EPDK, 1 Nisan 2026), Aksa Sivas 3,290271 (EPDK, 1 Mayıs 2026), UDAŞ 3,363385 (UDAŞ tarifesi, Kasım 2026), Palgaz 2,700495 (Palgaz tarifesi). Diğer iller için bu değerlerin ortancası (3,33 TL/Sm³) tahmini olarak kullanılır ve ilk faturayla düzeltilir. 1 Ocak 2027 itibarıyla EPDK yeni tarife dönemi başlıyor; bedeller değişebilir.",
   "prices": {
     "validFrom": "2026-04-04",
     "tier1PerSm3": 10.625,
     "tier2PerSm3": 18,
     "unsubsidizedPerSm3": 18,
     "vatRate": 0.2,
-    "otvPerSm3": 0
+    "otvPerSm3": 0.1468
   },
   "provinces": [
     {
@@ -16,7 +16,7 @@
       "name": "Adana",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         263.74,
         289.96,
@@ -37,7 +37,7 @@
       "name": "Adıyaman",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         325.54,
         274.42,
@@ -58,7 +58,7 @@
       "name": "Afyonkarahisar",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         303.5,
         328.6,
@@ -79,7 +79,7 @@
       "name": "Ağrı",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         411.97,
         428.28,
@@ -100,7 +100,7 @@
       "name": "Amasya",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         303.14,
         325.85,
@@ -119,9 +119,9 @@
     {
       "code": 6,
       "name": "Ankara",
-      "distributor": "",
+      "distributor": "BaşkentGaz",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.0,
       "monthlyLimitsSm3": [
         344.73,
         326.8,
@@ -140,9 +140,9 @@
     {
       "code": 7,
       "name": "Antalya",
-      "distributor": "",
+      "distributor": "Enerya Antalya",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 5.21,
       "monthlyLimitsSm3": [
         221.24,
         230.02,
@@ -163,7 +163,7 @@
       "name": "Artvin",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         279.62,
         283.38,
@@ -184,7 +184,7 @@
       "name": "Aydın",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         273.05,
         296.22,
@@ -205,7 +205,7 @@
       "name": "Balıkesir",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         264.22,
         305.38,
@@ -226,7 +226,7 @@
       "name": "Bilecik",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         292.39,
         323.16,
@@ -247,7 +247,7 @@
       "name": "Bingöl",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         303.01,
         308.89,
@@ -268,7 +268,7 @@
       "name": "Bitlis",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         367.22,
         355.81,
@@ -289,7 +289,7 @@
       "name": "Bolu",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         304.85,
         328.37,
@@ -310,7 +310,7 @@
       "name": "Burdur",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         296.73,
         318.34,
@@ -331,7 +331,7 @@
       "name": "Bursa",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         273.84,
         287.54,
@@ -352,7 +352,7 @@
       "name": "Çanakkale",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         256.76,
         295.16,
@@ -373,7 +373,7 @@
       "name": "Çankırı",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         295.44,
         311.27,
@@ -394,7 +394,7 @@
       "name": "Çorum",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         280.93,
         300.49,
@@ -415,7 +415,7 @@
       "name": "Denizli",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         310.77,
         307.46,
@@ -436,7 +436,7 @@
       "name": "Diyarbakır",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         396.53,
         399.53,
@@ -457,7 +457,7 @@
       "name": "Edirne",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         291.88,
         278.88,
@@ -478,7 +478,7 @@
       "name": "Elazığ",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         372.94,
         376.53,
@@ -499,7 +499,7 @@
       "name": "Erzincan",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         326.06,
         328.83,
@@ -518,9 +518,9 @@
     {
       "code": 25,
       "name": "Erzurum",
-      "distributor": "",
+      "distributor": "Palen",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 4.87,
       "monthlyLimitsSm3": [
         420.4,
         410.06,
@@ -541,7 +541,7 @@
       "name": "Eskişehir",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         290.29,
         299.15,
@@ -562,7 +562,7 @@
       "name": "Gaziantep",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         322.46,
         382.62,
@@ -583,7 +583,7 @@
       "name": "Giresun",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         247.1,
         278.11,
@@ -604,7 +604,7 @@
       "name": "Gümüşhane",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         332.26,
         354.22,
@@ -625,7 +625,7 @@
       "name": "Hakkari",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         427.61,
         429.59,
@@ -646,7 +646,7 @@
       "name": "Hatay",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         288,
         312.11,
@@ -667,7 +667,7 @@
       "name": "Isparta",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         321.02,
         352.12,
@@ -688,7 +688,7 @@
       "name": "Mersin",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         234.43,
         278.04,
@@ -707,7 +707,7 @@
     {
       "code": 34,
       "name": "İstanbul",
-      "distributor": "",
+      "distributor": "İGDAŞ",
       "correctionFactor": 1,
       "systemUsageFeePerSm3": 2.68513,
       "monthlyLimitsSm3": [
@@ -728,9 +728,9 @@
     {
       "code": 35,
       "name": "İzmir",
-      "distributor": "",
+      "distributor": "İzmirgaz",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.77,
       "monthlyLimitsSm3": [
         276.68,
         308.75,
@@ -751,7 +751,7 @@
       "name": "Kars",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         359.89,
         381.99,
@@ -772,7 +772,7 @@
       "name": "Kastamonu",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         306.06,
         319.48,
@@ -793,7 +793,7 @@
       "name": "Kayseri",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         302.33,
         341.44,
@@ -814,7 +814,7 @@
       "name": "Kırklareli",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         280.18,
         268.85,
@@ -835,7 +835,7 @@
       "name": "Kırşehir",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         262.01,
         280.77,
@@ -854,9 +854,9 @@
     {
       "code": 41,
       "name": "Kocaeli",
-      "distributor": "İzgaz",
+      "distributor": "Palgaz",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 2.700495,
       "monthlyLimitsSm3": [
         270.62,
         301.53,
@@ -875,9 +875,9 @@
     {
       "code": 42,
       "name": "Konya",
-      "distributor": "",
+      "distributor": "Selçuk Doğalgaz",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.62528,
       "monthlyLimitsSm3": [
         348.34,
         381.4,
@@ -898,7 +898,7 @@
       "name": "Kütahya",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         287.93,
         277.1,
@@ -919,7 +919,7 @@
       "name": "Malatya",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         397.11,
         405.88,
@@ -940,7 +940,7 @@
       "name": "Manisa",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         297.34,
         336.61,
@@ -961,7 +961,7 @@
       "name": "Kahramanmaraş",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         345.77,
         343.25,
@@ -982,7 +982,7 @@
       "name": "Mardin",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         310.5,
         275.8,
@@ -1003,7 +1003,7 @@
       "name": "Muğla",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         345,
         342,
@@ -1024,7 +1024,7 @@
       "name": "Muş",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         413.32,
         416.03,
@@ -1045,7 +1045,7 @@
       "name": "Nevşehir",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         296.07,
         306.37,
@@ -1066,7 +1066,7 @@
       "name": "Niğde",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         347.66,
         342.02,
@@ -1087,7 +1087,7 @@
       "name": "Ordu",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         242.27,
         281.82,
@@ -1108,7 +1108,7 @@
       "name": "Rize",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         263.36,
         288.94,
@@ -1129,7 +1129,7 @@
       "name": "Sakarya",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         263.2,
         285.85,
@@ -1148,9 +1148,9 @@
     {
       "code": 55,
       "name": "Samsun",
-      "distributor": "",
+      "distributor": "Samgaz",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 2.14,
       "monthlyLimitsSm3": [
         245.12,
         276.19,
@@ -1171,7 +1171,7 @@
       "name": "Siirt",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         331.5,
         349.44,
@@ -1192,7 +1192,7 @@
       "name": "Sinop",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         242.46,
         227.75,
@@ -1211,9 +1211,9 @@
     {
       "code": 58,
       "name": "Sivas",
-      "distributor": "",
+      "distributor": "Aksa Sivas",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.290271,
       "monthlyLimitsSm3": [
         311.08,
         333.62,
@@ -1234,7 +1234,7 @@
       "name": "Tekirdağ",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         253,
         256.31,
@@ -1255,7 +1255,7 @@
       "name": "Tokat",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         296.92,
         318.96,
@@ -1276,7 +1276,7 @@
       "name": "Trabzon",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         260.63,
         287.12,
@@ -1297,7 +1297,7 @@
       "name": "Tunceli",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         347.6,
         348.58,
@@ -1318,7 +1318,7 @@
       "name": "Şanlıurfa",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         345.07,
         344.37,
@@ -1337,9 +1337,9 @@
     {
       "code": 64,
       "name": "Uşak",
-      "distributor": "",
+      "distributor": "UDAŞ",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.363385,
       "monthlyLimitsSm3": [
         292.34,
         296.99,
@@ -1360,7 +1360,7 @@
       "name": "Van",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         381.61,
         400.75,
@@ -1381,7 +1381,7 @@
       "name": "Yozgat",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         272.07,
         289.4,
@@ -1402,7 +1402,7 @@
       "name": "Zonguldak",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         254.75,
         287.63,
@@ -1423,7 +1423,7 @@
       "name": "Aksaray",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         268.33,
         288.65,
@@ -1444,7 +1444,7 @@
       "name": "Bayburt",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         345.85,
         358.82,
@@ -1465,7 +1465,7 @@
       "name": "Karaman",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         275.47,
         298.24,
@@ -1486,7 +1486,7 @@
       "name": "Kırıkkale",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         283.26,
         299.93,
@@ -1507,7 +1507,7 @@
       "name": "Batman",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         332.9,
         343.12,
@@ -1528,7 +1528,7 @@
       "name": "Şırnak",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         327.93,
         324.78,
@@ -1549,7 +1549,7 @@
       "name": "Bartın",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         272.09,
         285.93,
@@ -1570,7 +1570,7 @@
       "name": "Ardahan",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         390.39,
         404.02,
@@ -1591,7 +1591,7 @@
       "name": "Iğdır",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         391.84,
         407.44,
@@ -1612,7 +1612,7 @@
       "name": "Yalova",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         213.06,
         244.86,
@@ -1633,7 +1633,7 @@
       "name": "Karabük",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         277.85,
         286.6,
@@ -1654,7 +1654,7 @@
       "name": "Kilis",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         279.83,
         401.12,
@@ -1675,7 +1675,7 @@
       "name": "Osmaniye",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         274.3,
         294.7,
@@ -1696,7 +1696,7 @@
       "name": "Düzce",
       "distributor": "",
       "correctionFactor": 1,
-      "systemUsageFeePerSm3": 2.68513,
+      "systemUsageFeePerSm3": 3.33,
       "monthlyLimitsSm3": [
         285.93,
         321.32,
