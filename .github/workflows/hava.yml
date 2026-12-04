@@ -16,6 +16,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Rastgele bekle (MET Norway, istekleri saat başına yığmamayı istiyor)
+        run: sleep $((RANDOM % 900))
       - run: node hava-guncelle.mjs
       - name: Değiştiyse kaydet
         run: |

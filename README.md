@@ -5,7 +5,7 @@ Uygulamanın internetten okuduğu iki dosya bu klasördedir. Bu klasör **ayrı 
 | Dosya | İçerik | Güncelleme |
 |---|---|---|
 | `veri.json` | 81 il × 12 ay limitleri, fiyatlar | Elle (BOTAŞ/EPDK değişince); `version` artırılmalı |
-| `hava.json` | 81 il merkezinin son 14 gün + 16 günlük ortalama sıcaklığı | Her gün otomatik (GitHub Actions) |
+| `hava.json` | 81 il merkezinin bugünden itibaren ~9 günlük ortalama sıcaklık tahmini | Her gün otomatik (GitHub Actions) |
 | `iller.json` | İl merkezi koordinatları | Değişmez |
 
 Telefon dosyaların **tamamını** indirir; hangi ilde olduğun gönderilmez.
@@ -19,4 +19,4 @@ Telefon dosyaların **tamamını** indirir; hangi ilde olduğun gönderilmez.
 
 Elle çalıştırmak için: `node hava-guncelle.mjs`
 
-Hava verisi: [Open-Meteo](https://open-meteo.com) (CC BY 4.0). Open-Meteo'nun ücretsiz kullanımı ticari olmayan projeler içindir; uygulama ücretli olursa Open-Meteo'nun ticari planı gerekir.
+Hava verisi: [MET Norway](https://api.met.no) Locationforecast 2.0 verilerinden türetilmiştir (CC BY 4.0 / NLOD 2.0). Ticari kullanım dahil ücretsizdir; istekler `LimitteKal/1.0` kimliğiyle, 4 ondalık koordinatla ve günde bir kez yapılır. Günlük ortalama, saatlik/6 saatlik anlık sıcaklıkların zaman ağırlıklı ortalamasıdır.
